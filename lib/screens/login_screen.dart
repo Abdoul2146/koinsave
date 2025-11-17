@@ -2,7 +2,6 @@
 import 'package:flutter/material.dart';
 import 'package:koinsave/screens/dashboard.dart';
 import 'package:koinsave/screens/signup_screen.dart';
-import 'package:koinsave/screens/forgot_password_screen.dart';
 import '../widgets/widgets.dart';
 
 class KoinsaveLoginScreen extends StatefulWidget {
@@ -118,13 +117,7 @@ class _KoinsaveLoginScreenState extends State<KoinsaveLoginScreen> {
                       alignment: Alignment.centerRight,
                       child: TextButton(
                         onPressed: () {
-                          Navigator.push(
-                            context,
-                            MaterialPageRoute(
-                              builder: (context) =>
-                                  const ForgotPasswordScreen(),
-                            ),
-                          );
+                          // Implement navigation for Forgot Password
                         },
                         child: const Text(
                           'Forgot Password?',
